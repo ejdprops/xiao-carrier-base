@@ -1580,7 +1580,7 @@
 			(uuid "85902802-6c52-44fa-8612-21b9fb5e223d")
 		)
 		(instances
-			(project "SeeeduinoXiao"
+			(project "Xiao Carrier Base"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
 					(reference "J1")
 					(unit 1)
@@ -1646,7 +1646,7 @@
 			(uuid "77e634d2-255a-4e77-8b64-f5e6d5a8261c")
 		)
 		(instances
-			(project "SeeeduinoXiao"
+			(project "Xiao Carrier Base"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
 					(reference "#PWR02")
 					(unit 1)
@@ -1759,7 +1759,7 @@
 			(uuid "a45016e6-b9ee-4d07-bdb1-fc47bc206b76")
 		)
 		(instances
-			(project "SeeeduinoXiao"
+			(project "Xiao Carrier Base"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
 					(reference "J3")
 					(unit 1)
@@ -1825,7 +1825,7 @@
 			(uuid "c36d211c-cb05-4bbd-b3db-2b7c0d0db3cc")
 		)
 		(instances
-			(project "SeeeduinoXiao"
+			(project "Xiao Carrier Base"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
 					(reference "#PWR04")
 					(unit 1)
@@ -1891,7 +1891,7 @@
 			(uuid "270988f8-1133-45b5-92ed-5f570e3c35cd")
 		)
 		(instances
-			(project "SeeeduinoXiao"
+			(project "Xiao Carrier Base"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
 					(reference "#PWR03")
 					(unit 1)
@@ -1975,7 +1975,7 @@
 			(uuid "cbc36a7c-b7ba-4669-a2a5-b3cb43528c40")
 		)
 		(instances
-			(project "SeeeduinoXiao"
+			(project "Xiao Carrier Base"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
 					(reference "J2")
 					(unit 1)
@@ -2041,7 +2041,7 @@
 			(uuid "06c18dab-a839-49d4-93df-8f44489dd866")
 		)
 		(instances
-			(project "SeeeduinoXiao"
+			(project "Xiao Carrier Base"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
 					(reference "#PWR01")
 					(unit 1)

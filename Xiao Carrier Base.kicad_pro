@@ -646,16 +646,16 @@
       {
         "filename": "Xiao Carrier Base.kicad_sch",
         "name": "Xiao Carrier Base",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "da985398-292d-4d7a-88da-1bbb7aaf1e6b"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J3-8",
     "variants": []
   },
   "sheets": [
     [
       "da985398-292d-4d7a-88da-1bbb7aaf1e6b",
-      "Root"
+      "Xiao Carrier Base"
     ]
   ],
   "text_variables": {},
